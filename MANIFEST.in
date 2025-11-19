@@ -1,0 +1,7 @@
+include README.md
+include LICENSE
+include requirements.txt
+include CONTRIBUTING.md
+recursive-include config *
+recursive-include examples *.py
+recursive-include map_scraper *.py

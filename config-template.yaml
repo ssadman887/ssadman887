@@ -1,0 +1,38 @@
+# Map Scraper Configuration Template
+# Copy and modify this file to use custom settings
+
+scraper:
+  # Map source: google_maps, openstreetmap, bing_maps
+  source: google_maps
+  
+  # Search parameters
+  location: "New York, NY"
+  search_query: "restaurants"
+  business_type: "Italian restaurant"
+  radius_km: 5
+  max_results: 50
+  
+  # Request settings
+  timeout_seconds: 30
+  rate_limit_requests_per_minute: 30
+  retry_attempts: 3
+  
+  # Data extraction
+  extract_emails: true
+  extract_phone: true
+  extract_website: true
+  validate_emails: false
+  
+  # Processing
+  deduplicate: true
+  headless_browser: true
+
+export:
+  # Output format: csv, json, jsonl
+  format: csv
+  output_path: "businesses.csv"
+
+logging:
+  # Log level: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  level: INFO
+  file: "map_scraper.log"

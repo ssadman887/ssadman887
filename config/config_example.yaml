@@ -1,0 +1,49 @@
+# Map Scraper Configuration Example
+# Copy this file and modify the values according to your needs
+
+scraper:
+  # Map source: google_maps, openstreetmap, bing_maps
+  source: google_maps
+  
+  # Search parameters
+  location: "New York, NY"
+  search_query: "restaurants"
+  business_type: "Italian restaurant"  # Optional category filter
+  
+  # Geographic parameters
+  radius_km: 5  # Search radius in kilometers
+  
+  # Result limits
+  max_results: 50
+  
+  # Request settings
+  timeout_seconds: 30
+  rate_limit_requests_per_minute: 30
+  retry_attempts: 3
+  retry_delay_seconds: 1.0
+  
+  # User-Agent (optional)
+  # user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  
+  # Browser settings
+  headless_browser: true
+  
+  # Data extraction
+  extract_emails: true
+  extract_phone: true
+  extract_website: true
+  validate_emails: false  # Set to true for stricter email validation
+  
+  # Processing
+  deduplicate: true  # Remove duplicate businesses
+
+export:
+  # Output format: csv, json, jsonl
+  format: csv
+  output_path: "businesses.csv"
+
+logging:
+  # Log level: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  level: INFO
+  # Optional: Log file path
+  # file: "map_scraper.log"
